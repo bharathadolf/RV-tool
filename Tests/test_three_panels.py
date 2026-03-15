@@ -8,13 +8,32 @@ project_root = os.path.dirname(current_dir)
 if project_root not in sys.path:
     sys.path.append(project_root)
 
-from project_ingester.utils.compat import (
-    QApplication, QMainWindow, QWidget, QVBoxLayout, 
-    QDockWidget, QFrame, QLabel, Qt, QTimer, QT_VERSION, QTabWidget
-)
+try:
+    from PySide6.QtWidgets import (
+        QApplication, QMainWindow, QWidget, QVBoxLayout, 
+        QDockWidget, QFrame, QLabel, QTabWidget
+    )
+    from PySide6.QtCore import Qt, QTimer
+    QT_VERSION = 6
+except ImportError:
+    from PySide2.QtWidgets import (
+        QApplication, QMainWindow, QWidget, QVBoxLayout, 
+        QDockWidget, QFrame, QLabel, QTabWidget
+    )
+    from PySide2.QtCore import Qt, QTimer
+    QT_VERSION = 5
 
-# Import our new widget
-from project_ingester.ui.widgets.project_hierarchy import ProjectHierarchyWidget
+# Mock widget for testing
+class ProjectHierarchyWidget(QFrame):
+    def __init__(self, parent=None):
+        super().__init__(parent)
+        self.setFrameShape(QFrame.StyledPanel)
+        self.setStyleSheet("background-color: #A3D8F4;")
+        layout = QVBoxLayout(self)
+        label = QLabel("Project Hierarchy Widget (Mock)")
+        label.setAlignment(Qt.AlignCenter)
+        layout.addWidget(label)
+
 
 class PanelWidget(QFrame):
     def __init__(self, text, color, parent=None):

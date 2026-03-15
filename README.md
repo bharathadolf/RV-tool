@@ -19,9 +19,9 @@ In its final form, this tool will connect to **Kitsu** (CGWire) to access projec
 
 ## Screenshots
 
-*(Currently in demo phase. Add screenshots of the interface here)*
+Here is a preview of the Three Panel Dockable Window interface:
 
-![Demo Interface Screenshot](./placeholder_screenshot.png)
+![Demo Interface Screenshot](./Screenshot.png)
 
 ## Getting Started
 
