@@ -2,7 +2,7 @@
 
 Welcome to the **RV Tool** repository!
 
-This project is currently in its **demo version**. The goal of this tool is to provide a seamless interface for [RV](https://www.autodesk.com/products/rv/overview) (a professional image and sequence viewer). 
+This project is currently in its **demo version**. The goal of this tool is to provide a seamless interface for [RV](https://www.autodesk.com/products/rv/overview) (a professional image and sequence viewer).
 
 In its final form, this tool will connect to **Kitsu** (CGWire) to access projects and metadata regarding the shots, allowing for integrated and efficient review workflows.
 
@@ -19,14 +19,22 @@ In its final form, this tool will connect to **Kitsu** (CGWire) to access projec
 
 ## Screenshots
 
-The first interface that opens when launching the RV tool is the Connect to Kitsu pop-up dialog window:
-
-![Connect to Kitsu Screenshot](./Screenshot-RV%20tool.png)
-
 Here is a preview of the Three Panel Dockable Window interface:
 
 ![Demo Interface Screenshot](./Screenshot.png)
 
+The first interface that opens when launching the RV tool is the Connect to Kitsu pop-up dialog window:
+
+![Connect to Kitsu Screenshot](./Screenshot-RV%20tool.png)
+
+Here is how to access the custom pipeline setup:
+
+![Studio Access Screenshot](./Screenshot-StudioAcess.png)
+
+Here is how the panels appear when clicking on the studio tab:
+
+![Panels Screenshot](./Screenshot%20-%20Panels.png)
+
 ## Getting Started
 
-*(Add instructions later on how to install and run the tool once development progresses)*
+_(Add instructions later on how to install and run the tool once development progresses)_
