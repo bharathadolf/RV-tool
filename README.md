@@ -19,6 +19,10 @@ In its final form, this tool will connect to **Kitsu** (CGWire) to access projec
 
 ## Screenshots
 
+The first interface that opens when launching the RV tool is the Connect to Kitsu pop-up dialog window:
+
+![Connect to Kitsu Screenshot](./Screenshot-RV%20tool.png)
+
 Here is a preview of the Three Panel Dockable Window interface:
 
 ![Demo Interface Screenshot](./Screenshot.png)
