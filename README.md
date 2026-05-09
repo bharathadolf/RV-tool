@@ -21,19 +21,19 @@ In its final form, this tool will connect to **Kitsu** (CGWire) to access projec
 
 Here is a preview of the Three Panel Dockable Window interface:
 
-![Demo Interface Screenshot](./Screenshot.png)
+![Demo Interface Screenshot](./images/Screenshot.png)
 
 The first interface that opens when launching the RV tool is the Connect to Kitsu pop-up dialog window:
 
-![Connect to Kitsu Screenshot](./Screenshot-RV%20tool.png)
+![Connect to Kitsu Screenshot](./images/Screenshot-RV%20tool.png)
 
 Here is how to access the custom pipeline setup:
 
-![Studio Access Screenshot](./Screenshot-StudioAcess.png)
+![Studio Access Screenshot](./images/Screenshot-StudioAcess.png)
 
 Here is how the panels appear when clicking on the studio tab:
 
-![Panels Screenshot](./Screenshot%20-%20Panels.png)
+![Panels Screenshot](./images/Screenshot%20-%20Panels.png)
 
 ## Getting Started
 
